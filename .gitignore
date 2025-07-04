@@ -1,0 +1,9 @@
+__pycache__
+dist/
+build/
+*.egg-info
+.mypy_cache/
+.vscode/
+checkpoints/
+.logs/
+.pytest_cache/
